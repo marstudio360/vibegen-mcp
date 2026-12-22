@@ -1,5 +1,7 @@
 # VibeGen MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-marstudio360-vibegen-mcp-54f01606/badge.svg)](https://www.tensorblock.co/mcp/servers/github-marstudio360-vibegen-mcp-54f01606)
+
 Lets your AI drive a live generative art studio: read the canvas, move knobs, switch engines.
 
 VibeGen MCP connects your AI to a running VibeGen generative art studio over the studio's HTTP API. It reads the live canvas state and every parameter, moves sliders and switches engines in real time, briefly highlights the controls it is talking about, saves, lists, reads and applies presets as JSON files, and captures a PNG snapshot of the canvas so the AI can see what it made. It can also read an engine's source (GLSL or TypeScript) and write a new version that hot-reloads into the canvas.
